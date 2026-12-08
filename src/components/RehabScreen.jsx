@@ -152,7 +152,7 @@ export default function RehabScreen({ onBack, rotinas, onRoutineComplete, rathle
       {step.how && (
         <div style={{ padding: space.md, background: color.surface, borderRadius: radius.lg, marginBottom: space.md, border: "1px solid " + color.border }}>
           <div style={{ fontSize: ty.xs, fontWeight: 700, color: color.alert, marginBottom: 6 }}>Como fazer</div>
-          <div style={{ fontSize: ty.sm, color: color.textDim, lineHeight: 1.6 }}>{step.how}</div>
+          <div style={{ fontSize: ty.sm, color: color.textDim, lineHeight: 1.6, whiteSpace: "pre-line" }}>{step.how}</div>
         </div>
       )}
 

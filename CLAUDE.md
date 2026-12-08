@@ -87,6 +87,30 @@ entram no código nem aqui (decisão do Filipe, 25/11/2026). Fonte única no có
 - **Palmilha:** o app só REGISTRA (`palmilha` em `treino_concluido`), nunca
   prescreve. Postural (histórico) ≠ biomecânica (indicação de 2021).
 
+## Descrições "como fazer" dos exercícios (campo `how`, desde 08/12/2026)
+
+Todo exercício novo nasce neste formato, string única com 4 linhas separadas
+por `\n` (os containers em `RehabScreen` e `WorkoutScreen` usam
+`whiteSpace: "pre-line"`; sem markdown, o app renderiza texto puro):
+
+```
+Posição: onde fica e como posiciona o corpo
+Movimento: o que fazer, com o tempo de cada fase quando houver
+Erro comum: o erro específico que anula o exercício
+Deve sentir: onde deve sentir, e onde NÃO deve
+```
+
+- Português para quem nunca pisou numa academia. Jargão só traduzido
+  ("parte de baixo da panturrilha, perto do calcanhar", não "sóleo";
+  "sem deixar o tronco girar", não "antirrotação").
+- Referência corporal concreta ("joelho alinhado com o segundo dedo do pé").
+- Frases curtas, nada de parágrafo.
+- Sempre dizer o que fazer sem o equipamento ideal (elástico, parceiro, degrau).
+- Nota clínica/técnica (graus, "avaliação 2021") fica em comentário no código
+  ou na tela da avaliação, não no `how`.
+- Já convertidos: FORCA_PROTETIVA, PLIOMETRIA, MOBILIDADE. Os blocos de rehab
+  (REHAB_BASE_2X, Rathleff, manutenção) ainda estão no formato antigo.
+
 ## Gates (nunca pular)
 
 - **Pliometria** (`data/forcaProtetiva.js`, `gatePliometria`): só libera com 28 dias
